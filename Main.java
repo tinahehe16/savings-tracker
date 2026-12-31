@@ -96,9 +96,9 @@ public class Main {
            }while(option<1 || option>5);
            
            switch(option){
-               case 1: Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses); 
-                break;
-               case 2: Challangeplan();
+               case 1: summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses); 
+                break; }
+              /*  case 2: Challangeplan();
                 break;
                case 3: AdditionGoal();
                 break;
