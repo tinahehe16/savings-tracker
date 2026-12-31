@@ -80,7 +80,7 @@ public class Main {
        System.out.printf("\nToday's money after expenses: RM,%.2f\n", AfterExpenses);
        System.out.printf("Amount still needed for your goal: RM,%.2f\n", amountNeeded);
        System.out.println("Days remaining: " + daysRemaining);
-       System.out.printf("Regular daily saving target: RM%.2f\n", amountNeeded);
+       System.out.printf("Regular daily saving target: RM%.2f\n", dailySavingTarget);
     
        do{
            System.out.println("\n1. View saving summary");
@@ -96,7 +96,7 @@ public class Main {
            }while(option<1 || option>5);
            /*
            switch(option){
-               case 1: Savingmethod(name, GoalAmount, saving, amountNeeded, date, dailySavingTarget, TodayMoney, expenses); 
+               case 1: Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses); 
                 break;
                case 2: Challangeplan();
                 break;
