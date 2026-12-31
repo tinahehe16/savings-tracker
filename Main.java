@@ -96,7 +96,7 @@ public class Main {
            }while(option<1 || option>5);
            /*
            switch(option){
-               case 1: Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses); 
+               case 1: Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses); 
                 break;
                case 2: Challangeplan();
                 break;
