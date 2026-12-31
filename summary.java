@@ -1,4 +1,4 @@
-public static void Savingmethod (String name, double GoalAmount, double saving, double amountNeeded, LocalDate goalDate, double dailySavingTarget, double TodayMoney, double expenses){
+public static void Savingmethod (String name, double GoalAmount, double saving, double amountNeeded, LocalDate goalDate, double dailySavingTarget, double TodayMoney, double expenses, double AterExpenses){
 
   System.out.println("---SAVINGS SUMMARY---");
 
@@ -12,10 +12,9 @@ public static void Savingmethod (String name, double GoalAmount, double saving, 
   System.out.printf("Today's available money: RM %.2f\n", TodayMoney);
   System.out.printf("Today's expenses: RM%,.2f\n", expenses);
   
-  double aftExpenses = TodayMoney - expenses;
-  double aftDaily = aftExpenses - dailySavingTarget;
+  double AfterDaily = aftExpenses - dailySavingTarget;
   
-  System.out.printf("Money left after expenses: RM%,.2f\n", aftExpenses);
-  System.out.printf("Money left after expenses: RM%,.2f\n", aftDaily);
+  System.out.printf("Money left after expenses: RM%,.2f\n", AfterExpenses);
+  System.out.printf("Money left after expenses: RM%,.2f\n", AfterDaily);
 
 }
