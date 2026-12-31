@@ -8,7 +8,6 @@ public class ChallengePlan {
             return 0.0;
         }
 
-        // Pendekkan baki hari sebanyak 1/4 (contoh: 59 * 0.75 = 44.25 -> 45 hari)
         int challengeDays = (int) Math.ceil(daysRemaining * 0.75);
         if (challengeDays < 1) {
             challengeDays = 1;
