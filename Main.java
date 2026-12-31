@@ -98,7 +98,7 @@ public class Main {
            switch(option){
                case 1: summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses); 
                 break; }
-              /*  case 2: Challangeplan();
+               case 2: challengeDailyTarget = ChallengePlan.updateChallengePlan(amountNeeded, daysRemaining, dailySavingTarget, AfterExpenses);
                 break;
                case 3: AdditionGoal();
                 break;
