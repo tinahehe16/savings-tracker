@@ -15,8 +15,8 @@ public static void Savingmethod (String name, double GoalAmount, double saving, 
   
   double AfterDaily = AfterExpenses - dailySavingTarget;
   
-  System.out.printf("Money left after expenses: RM%,.2f\n", AfterExpenses);
-  System.out.printf("Money left after expenses and regular saving: RM%,.2f\n", AfterDaily);
+  System.out.printf("Money left after expenses: RM %.2f\n", AfterExpenses);
+  System.out.printf("Money left after expenses and regular saving: RM %.2f\n", AfterDaily);
   System.out.println();
 
 }
