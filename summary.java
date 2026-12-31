@@ -3,18 +3,18 @@ public static void Savingmethod (String name, double GoalAmount, double saving, 
   System.out.println("---SAVINGS SUMMARY---");
 
   System.out.print("Name: " + name);
-  System.out.prinf("Main goal: RM%,.2f\n", GoalAmount);
-  System.out.prinf("Already saved: RM%,.2f\n", saving);
-  System.out.prinf("Still needed: RM%,.2f\n", amountNeeded);
+  System.out.prinf("Main goal: RM %.2f\n", GoalAmount);
+  System.out.prinf("Already saved: RM %.2f\n", saving);
+  System.out.prinf("Still needed: RM %.2f\n", amountNeeded);
   System.out.print("Goal date: " + goalDate);
-  System.out.printf("Regular daily saving target: RM%,.2f\n", dailySavingTarget);
+  System.out.printf("Regular daily saving target: RM %.2f\n", dailySavingTarget);
 
   System.out.printf("Today's available money: RM %.2f\n", TodayMoney);
-  System.out.printf("Today's expenses: RM%,.2f\n", expenses);
+  System.out.printf("Today's expenses: RM %.2f\n", expenses);
   
   double AfterDaily = aftExpenses - dailySavingTarget;
   
-  System.out.printf("Money left after expenses: RM%,.2f\n", AfterExpenses);
-  System.out.printf("Money left after expenses: RM%,.2f\n", AfterDaily);
+  System.out.printf("Money left after expenses: RM %.2f\n", AfterExpenses);
+  System.out.printf("Money left after expenses: RM %.2f\n", AfterDaily);
 
 }
