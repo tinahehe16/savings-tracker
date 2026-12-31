@@ -77,10 +77,10 @@ public class Main {
            dailySavingTarget = amountNeeded/daysRemaining;
        }
        
-       System.out.printf("\nToday's money after expenses: RM,%.2f\n", AfterExpenses);
-       System.out.printf("Amount still needed for your goal: RM,%.2f\n", amountNeeded);
+       System.out.printf("\nToday's money after expenses: RM %.2f\n", AfterExpenses);
+       System.out.printf("Amount still needed for your goal: RM %.2f\n", amountNeeded);
        System.out.println("Days remaining: " + daysRemaining);
-       System.out.printf("Regular daily saving target: RM%.2f\n", dailySavingTarget);
+       System.out.printf("Regular daily saving target: RM %.2f\n", dailySavingTarget);
     
        do{
            System.out.println("\n1. View saving summary");
@@ -94,7 +94,7 @@ public class Main {
                if(option<1 || option>5)
                    System.out.println("1 to 5 only ~(T_T~)");
            }while(option<1 || option>5);
-           /*
+           
            switch(option){
                case 1: Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses); 
                 break;
@@ -105,7 +105,7 @@ public class Main {
                case 4: Report();
                 break;
            }
-            */
+            
        }while(option != 5);
     
     System.out.println("Thank you, " + name + "! Keep saving regularly and check your progress again tomorrow. Maybe soon you can buy a sports car or perhaps buy a home in Jeddah.( this one we can generate many random quotes here)");
