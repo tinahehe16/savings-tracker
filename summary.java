@@ -1,4 +1,4 @@
-public static void (String name, double goal, double saved, double need, date, double dailySave, double available, double expenses){
+public static void Savingmethod (String name, double GoalAmount, double saving, double amountNeeded, date, double dailySavingTarget, double TodayMoney, double expenses){
 
   System.out.println("---SAVINGS SUMMARY---");
 
