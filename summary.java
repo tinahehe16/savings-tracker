@@ -4,9 +4,9 @@ public class summary{
 public static void Savingmethod (String name, double GoalAmount, double saving, double amountNeeded, LocalDate goalDate, double dailySavingTarget, double TodayMoney, double expenses, double AfterExpenses){
 
   System.out.println("Name: " + name);
-  System.out.prinf("Main goal: RM %.2f\n", GoalAmount);
-  System.out.prinf("Already saved: RM %.2f\n", saving);
-  System.out.prinf("Still needed: RM %.2f\n", amountNeeded);
+  System.out.printf("Main goal: RM %.2f\n", GoalAmount);
+  System.out.printf("Already saved: RM %.2f\n", saving);
+  System.out.printf("Still needed: RM %.2f\n", amountNeeded);
   System.out.println("Goal date: " + goalDate);
   System.out.printf("Regular daily saving target: RM %.2f\n", dailySavingTarget);
 
