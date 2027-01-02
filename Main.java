@@ -100,8 +100,10 @@ public class Main {
                 break; }
                case 2: challengeDailyTarget = ChallengePlan.updateChallengePlan(amountNeeded, daysRemaining, dailySavingTarget, AfterExpenses);
                 break;
-               case 3: AdditionGoal();
-                break;
+               case 3:
+                    input.nextLine();
+                    AdditionalGoal.addSavingsGoal(input, today);
+                    break;
                case 4:
                 double AfterDaily = summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses);
                 Report.report(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses, AfterDaily);
