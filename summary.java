@@ -1,7 +1,7 @@
 import java.time.LocalDate;
 public class summary{
 
-public static void Savingmethod (String name, double GoalAmount, double saving, double amountNeeded, LocalDate goalDate, double dailySavingTarget, double TodayMoney, double expenses, double AfterExpenses){
+public static double Savingmethod (String name, double GoalAmount, double saving, double amountNeeded, LocalDate goalDate, double dailySavingTarget, double TodayMoney, double expenses, double AfterExpenses){
 
   System.out.println("Name: " + name);
   System.out.printf("Main goal: RM %.2f\n", GoalAmount);
@@ -19,5 +19,6 @@ public static void Savingmethod (String name, double GoalAmount, double saving, 
   System.out.printf("Money left after expenses and regular saving: RM %.2f\n", AfterDaily);
   System.out.println();
 
+  return AfterDaily;
 }
 }
