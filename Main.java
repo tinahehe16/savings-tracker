@@ -103,7 +103,7 @@ public class Main {
                case 3: AdditionGoal();
                 break;
                case 4:
-                double AfterDaily = summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses)
+                double AfterDaily = summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses);
                 Report.report(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses, AfterDaily);
                 break;
            } */
