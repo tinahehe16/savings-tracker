@@ -94,7 +94,7 @@ public class Main {
                if(option<1 || option>5)
                    System.out.println("1 to 5 only ~(T_T~)");
            }while(option<1 || option>5);
-           
+
            switch(option){
                case 1: summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses); 
                 break; }
@@ -102,7 +102,9 @@ public class Main {
                 break;
                case 3: AdditionGoal();
                 break;
-               case 4: Report.report(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses, AfterDaily);
+               case 4:
+                double AfterDaily = summary.Savingmethod(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses)
+                Report.report(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses, AfterDaily);
                 break;
            } */
             
