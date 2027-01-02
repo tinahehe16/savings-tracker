@@ -102,7 +102,7 @@ public class Main {
                 break;
                case 3: AdditionGoal();
                 break;
-               case 4: Report();
+               case 4: Report.report(name, GoalAmount, saving, amountNeeded, goalDate, dailySavingTarget, TodayMoney, expenses, AfterExpenses, AfterDaily);
                 break;
            } */
             
